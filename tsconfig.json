@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",          // 目标编译版本建议和module匹配
+    "module": "ESNext",           // 修改为 ESNext 以支持 import.meta
+    "moduleResolution": "bundler", // 使用 bundler 解析，更适合 Vite
+    "esModuleInterop": true,     // 兼容CommonJS和ES模块
+    "allowSyntheticDefaultImports": true, // 允许合成默认导入
+    "strict": true,              // 开启严格模式（可选但推荐）
+    "skipLibCheck": true,         // 跳过库文件检查（可选）
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": ["src/**/*" ,"env.d.ts"],       // 你的源码目录
+  "exclude": ["node_modules"],
+}

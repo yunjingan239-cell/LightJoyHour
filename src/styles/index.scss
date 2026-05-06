@@ -1,0 +1,160 @@
+// 全局样式文件
+@import 'element-plus/dist/index.css';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+/* ElMessageBox 样式 - 参考图片复刻 */
+.el-message-box {
+  --el-message-box-border-radius: 30px !important;
+  border-radius: 30px !important;
+  overflow: hidden !important;
+  border: none !important;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15) !important;
+  background: white !important;
+}
+
+.el-message-box .el-message-box__header {
+  background: #ffffff !important;
+  padding: 32px 24px 16px !important;
+  text-align: center !important;
+  border-bottom: none !important;
+}
+
+.el-message-box .el-message-box__title {
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  color: #333333 !important;
+}
+
+.el-message-box .el-message-box__headerbtn {
+  display: none !important;
+}
+
+.el-message-box .el-message-box__content {
+  padding: 16px 24px 32px !important;
+  text-align: center !important;
+}
+
+.el-message-box .el-message-box__container {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+}
+
+.el-message-box .el-message-box__status {
+  width: 72px !important;
+  height: 72px !important;
+  border-radius: 50% !important;
+  background: #ffeaea !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin-bottom: 16px !important;
+}
+
+.el-message-box .el-message-box__status svg {
+  width: 32px !important;
+  height: 32px !important;
+}
+
+.el-message-box .el-message-box__icon--warning {
+  color: #ef4444 !important;
+}
+
+.el-message-box .el-message-box__message {
+  font-size: 14px !important;
+  color: #999999 !important;
+}
+
+.el-message-box .el-message-box__message p {
+  margin: 0 !important;
+}
+
+.el-message-box .el-message-box__btns {
+  display: flex !important;
+  gap: 12px !important;
+  padding: 0 24px 24px !important;
+  background: white !important;
+  border-top: none !important;
+}
+
+.el-message-box .el-message-box__btns .el-button {
+  flex: 1 !important;
+  height: 44px !important;
+  border-radius: 22px !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  border: none !important;
+  transition: all 0.2s ease !important;
+}
+
+.el-message-box .el-message-box__btns .el-button:first-child {
+  background: #f5f5f5 !important;
+  color: #666666 !important;
+}
+
+.el-message-box .el-message-box__btns .el-button:first-child:hover {
+  background: #eeeeee !important;
+}
+
+.el-message-box .el-message-box__btns .el-button:last-child {
+  background: #7fb8a3 !important;
+  color: white !important;
+}
+
+.el-message-box .el-message-box__btns .el-button:last-child:hover {
+  background: #6fa893 !important;
+}
+
+/* 覆盖所有类型消息框的头部样式 */
+.el-message-box--error .el-message-box__header,
+.el-message-box--warning .el-message-box__header,
+.el-message-box--info .el-message-box__header,
+.el-message-box--success .el-message-box__header {
+  background: #ffffff !important;
+}
+
+/* 覆盖按钮样式 */
+.el-message-box .el-message-box__btns .el-button--default,
+.el-message-box .el-message-box__btns .el-button--primary,
+.el-message-box .el-message-box__btns .el-button--danger {
+  flex: 1 !important;
+  height: 44px !important;
+  border-radius: 22px !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  border: none !important;
+  transition: all 0.2s ease !important;
+}
+
+.el-message-box .el-message-box__btns .el-button--default {
+  background: #f5f5f5 !important;
+  color: #666666 !important;
+}
+
+.el-message-box .el-message-box__btns .el-button--primary,
+.el-message-box .el-message-box__btns .el-button--danger {
+  background: #7fb8a3 !important;
+  color: white !important;
+}
+
+/* 确保没有渐变背景 */
+.el-message-box__header,
+.el-message-box__btns,
+.el-message-box,
+.el-button--danger,
+.el-button--primary {
+  background-image: none !important;
+}

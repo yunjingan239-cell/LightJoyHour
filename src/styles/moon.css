@@ -1,0 +1,99 @@
+/* 暗色模式样式 - 使用 !important 确保优先级 */
+html.dark,
+[data-theme='dark'] {
+  --el-bg-color: #1d1e1f !important;
+  --el-bg-color-overlay: #2d2e30 !important;
+  --el-text-color-primary: #e4e7ed !important;
+  --el-text-color-regular: #c0c4cc !important;
+  --el-text-color-secondary: #a0a4a9 !important;
+  --el-text-color-placeholder: #808489 !important;
+  --el-border-color: #4c4d4f !important;
+  --el-border-color-light: #3c3d3f !important;
+  --el-border-color-lighter: #2d2e30 !important;
+  --el-border-color-extra-light: #1d1e1f !important;
+  --el-box-shadow: 0 1px 6px rgba(0, 0, 0, 0.2) !important;
+  --el-box-shadow-light: 0 2px 12px 0 rgba(0, 0, 0, 0.3) !important;
+  --el-box-shadow-lighter: 0 0 8px 0 rgba(0, 0, 0, 0.1) !important;
+  --el-fill-color: #2d2e30 !important;
+  --el-fill-color-light: #3c3d3f !important;
+  --el-fill-color-lighter: #4c4d4f !important;
+  --el-fill-color-blank: #1d1e1f !important;
+  --el-fill-color-darker: #5c5d5f !important;
+  --el-mask-color: rgba(0, 0, 0, 0.5) !important;
+  --el-mask-color-extra-light: rgba(0, 0, 0, 0.3) !important;
+}
+
+/* 暗色模式全局样式 */
+html.dark body,
+[data-theme='dark'] body {
+  background-color: #1d1e1f !important;
+  color: #e4e7ed !important;
+}
+
+/* 暗色模式表格样式 */
+html.dark .el-table,
+[data-theme='dark'] .el-table {
+  background-color: #2d2e30 !important;
+  border-color: #4c4d4f !important;
+}
+
+html.dark .el-table th,
+[data-theme='dark'] .el-table th {
+  background-color: #2d2e30 !important;
+  color: #e4e7ed !important;
+  border-color: #4c4d4f !important;
+}
+
+html.dark .el-table td,
+[data-theme='dark'] .el-table td {
+  background-color: #2d2e30 !important;
+  border-color: #4c4d4f !important;
+  color: #c0c4cc !important;
+}
+
+html.dark .el-table__row,
+[data-theme='dark'] .el-table__row {
+  background-color: #2d2e30 !important;
+}
+
+html.dark .el-table__row:nth-child(even),
+[data-theme='dark'] .el-table__row:nth-child(even) {
+  background-color: #3c3d3f !important;
+}
+
+html.dark .el-table__row:hover > td,
+[data-theme='dark'] .el-table__row:hover > td {
+  background-color: #3c3d3f !important;
+}
+
+/* 暗色模式按钮样式 */
+html.dark .el-button--primary,
+[data-theme='dark'] .el-button--primary {
+  background-color: #409eff !important;
+  border-color: #409eff !important;
+  color: #ffffff !important;
+}
+
+html.dark .el-button--primary:hover,
+[data-theme='dark'] .el-button--primary:hover {
+  background-color: #66b1ff !important;
+  border-color: #66b1ff !important;
+  color: #ffffff !important;
+}
+
+/* 暗色模式标签样式 */
+html.dark .el-tag,
+[data-theme='dark'] .el-tag {
+  background-color: #2d2e30 !important;
+  border-color: #4c4d4f !important;
+  color: #c0c4cc !important;
+}
+
+html.dark .el-tag--success,
+[data-theme='dark'] .el-tag--success {
+  background-color: #132f1f !important;
+  border-color: #1a5a32 !important;
+  color: #67c23a !important;
+}
+
+/* 添加更多样式... */
